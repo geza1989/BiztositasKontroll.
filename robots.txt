@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biztositas-kontroll.onrender.com/sitemap.xml
